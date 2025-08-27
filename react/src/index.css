@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root{
+  color: #136113c5;
+}
+.sidebar::-webkit-scrollbar{
+  width: 4px;
+  height: 100%;
+}
+.sidebar::-webkit-scrollbar-track{
+  background: transparent;
+}
+.sidebar::-webkit-scrollbar-thumb{
+  background: rgb(40, 142, 210);
+}
